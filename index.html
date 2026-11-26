@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Publish your podcasts everywhere with Pod. Upload your audio and distribute it to Spotify, Apple Podcasts, Google Podcasts, Pocket Casts, and more.">
+
+    <!-- Preload local Chivo font -->
+<link rel="preload"
+      href="./assets/fonts/chivo-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+    <link rel="stylesheet" href="style.css">
+    <title>Pod Request Access Landing Page</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <div class="brand">
+            <img src="assets/desktop/logo.svg" alt="Pod">
+        </div>
+
+        <div class="content">
+            <h1 class="primary-heading">
+                <span>PUBLISH YOUR PODCASTS</span>
+                <br>
+                <span>EVERYWHERE.</span>
+            </h1>
+
+            <p class="service-text">
+                Upload your audio to Pod with a single click. We'll then
+                distribute your podcast to Spotify, Apple Podcasts,
+                Google Podcasts, Pocket Casts and more!
+            </p>
+
+            <form>
+                <label for="email-input">Email address (required)</label>
+                <div class="email-field">
+                    <input
+                        type="email"
+                        name="email"
+                        id="email-input"
+                        placeholder="Email address"
+                        aria-describedby="email-error"
+                        autocomplete="email"
+                        required
+                    >
+                    <button type="submit">Request Access</button>
+                </div>
+                <p class="error-message" id="email-error" aria-live="polite" aria-atomic="true"></p>
+                <p class="form-status" role="status"></p>
+            </form>
+
+            <!-- Platform names are already included in the description. -->
+            <div class="platform-logo">
+                <img src="assets/desktop/spotify.svg" alt="">
+                <img src="assets/desktop/apple-podcast.svg" alt="">
+                <img src="assets/desktop/google-podcasts.svg" alt="">
+                <img src="assets/desktop/pocket-casts.svg" alt="">
+            </div>
+        </div>
+
+        <picture class="image">
+    <source
+        media="(max-width: 600px)"
+        srcset="assets/mobile/image-host.webp"
+    >
+
+    <source
+        media="(max-width: 900px)"
+        srcset="assets/tablet/image-host.webp"
+    >
+
+    <img
+        src="assets/desktop/image-host.webp"
+        alt=""
+        fetchpriority="high"
+    >
+</picture>
+
+        <div class="pattern-dots">
+            <img src="assets/desktop/bg-pattern-dots.svg" alt="">
+        </div>
+    </main>
+</body>
+</html>
