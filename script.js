@@ -45,7 +45,7 @@ function showError(message) {
 
 function clearError() {
     errorMessage.textContent = "";
-    emailInput.removeAttribute("aria-invalid");
+    emailInput.setAttribute("aria-invalid", "false");
 }
 
 
