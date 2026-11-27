@@ -13,6 +13,7 @@ The primary goal of this project was to develop a deeper understanding of fronte
     - [The Challenge](#the-challenge)
     - [Features](#features)
     - [Responsive Design Showcase](#responsive-design-showcase)
+    - [Links](#links)
   - [My Process](#my-process)
     - [Built With](#built-with)
     - [What I Learned](#what-i-learned)
@@ -95,6 +96,11 @@ Users should be able to:
 </table>
 
 These development previews were captured before the final accessibility and image optimization updates. The current implementation includes additional refinements.
+
+### Links
+
+- [Live Website](https://golu-dhama.github.io/pod-request-access/)
+- [GitHub Repository](https://github.com/golu-dhama/pod-request-access)
 
 ## My Process
 
