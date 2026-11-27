@@ -1,0 +1,29 @@
+# Personal learning notes
+/notes/
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+
+# Log files
+*.log
+
+# Design source files
+*.fig
+*.sketch
+*.xd
+/design/
