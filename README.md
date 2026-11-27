@@ -95,7 +95,7 @@ Users should be able to:
   </tr>
 </table>
 
-These development previews were captured before the final accessibility and image optimization updates. The current implementation includes additional refinements.
+These screenshots showcase the final implementation across desktop, tablet, and mobile viewports.
 
 ### Links
 
